@@ -1,0 +1,16 @@
+Welcome to the Bunny wiki!
+
+Current Project [Board](https://github.com/users/aimeelramirez/projects/8).
+
+Current [Status](https://github.com/users/aimeelramirez/projects/8/views/1?pane=info&statusUpdateId=41548) Updates
+|Project Links|
+|--|
+|[Demo App](https://aimeelramirez.github.io/Bunny/)|
+|[Frontend](https://github.com/aimeelramirez/Bunny)|
+|[Backend](https://bunny-backend-ce104ef992fd.herokuapp.com/)|
+
+![alt text](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTZmZ2VoOGIybDQxMnkwejZmd214dmZycGdqanhsMHNxMHQ3cXAyaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/n6yyaeWBnAjlFiq00X/giphy.gif)
+
+
+Current Research: 
+https://developers.pinterest.com/docs/api/v5/introduction
