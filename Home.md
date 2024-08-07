@@ -1,6 +1,3 @@
-Certainly! Here’s the updated version with emojis added:
-
----
 
 # Welcome to the Bunny Wiki! 🐰
 
