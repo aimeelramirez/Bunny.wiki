@@ -80,8 +80,10 @@ To create a comprehensive and understandable tutorial, it's essential to capture
 
 Using a camera to create interactive knitting tutorials is the most affordable and practical solution, especially when access to advanced 360-degree imaging tools is limited. It provides a cost-effective, versatile, and user-friendly approach to capturing the knitting process. Additionally, for those who cannot use their hands as models, simulation software like Unity and 3D hand controllers offer an excellent alternative, ensuring an engaging and accessible learning experience for all users.
 
-First I'll apply a basic example for tracking hands using OpenCV and TensorFlow with a pre-trained object detection model.
+First, I'll demonstrate a basic example of hand tracking using OpenCV and TensorFlow with a pre-trained object detection model. 🖐️
 
-https://docs.unity3d.com/Packages/com.unity.xr.legacyinputhelpers@2.1/manual/index.html#tracked-pose-driver 
+For more details, refer to the Unity XR Legacy Input Helpers documentation: [Tracked Pose Driver](https://docs.unity3d.com/Packages/com.unity.xr.legacyinputhelpers@2.1/manual/index.html#tracked-pose-driver). 📚
 
-I'd like to host it still here in Github using WebGL with Unity getting the Hands to be tracked. 
+I plan to host the project on GitHub, utilizing WebGL with Unity to enable hand tracking. Since I am currently unemployed and can't afford more advanced solutions, I'll make use of what I have. I understand it won't be 100% accurate for tracking the finger limbs/digits, but I will use the resources available to me: [Leap Motion Rigged Hand](https://github.com/leapmotion/leapjs-rigged-hand). 💻👐
+
+Additionally, I am currently open to opportunities for hire. If you have any openings, please feel free to reach out! 🚀
