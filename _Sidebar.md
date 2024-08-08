@@ -2,7 +2,7 @@
 # Welcome to the Bunny Wiki! 🐰
 
 ## Table of Contents 📑
-- [Day 2 ‐ Outsourcing Datasets](https://github.com/aimeelramirez/Bunny/wiki/Day-2-%E2%80%90-Outsourcing-%E2%80%90-Datasets) 🔍
+- [Day 2 ‐ Outsourcing Datasets](https://github.com/aimeelramirez/Bunny/wiki/Day-2-%E2%80%90-Outsourcing-Datasets) 🔍
 
 - [Day 1 ‐ Research](https://github.com/aimeelramirez/Bunny/wiki/Day-1-%E2%80%90-Research) 🔍
 - [Introduction](https://github.com/aimeelramirez/Bunny/wiki/Introduction) 📜
