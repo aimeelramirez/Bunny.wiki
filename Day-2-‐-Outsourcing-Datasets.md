@@ -28,7 +28,7 @@ Here's what I tried:
 3. **Third Attempt:** Focusing on counting loops on a single needle between the hands by removing the region highlight.
    ![Counting](https://github.com/user-attachments/assets/dc3ce281-33b8-46d1-8aa1-4ec9b3f58595)
 
-4. **Final Attempt:** Successfully reading the total and counting the rows in the region.
+4. **Final Attempt:** Successfully reading the total but increment numerals were mapped wrong within the region.
    ![Model](https://github.com/user-attachments/assets/e2e1f1cb-d5c5-44e9-8917-25c30b4a9afe)
 
 **Why Train a Model?**
