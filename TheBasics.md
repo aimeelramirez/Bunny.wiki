@@ -1,3 +1,4 @@
+
 ### The Basics 📚
 
 Reference Guide to go back to if needed.😉
@@ -5,6 +6,13 @@ Reference Guide to go back to if needed.😉
 Please take note of the following information:
 
 These images will assist you in understanding the commonly used abbreviations in knitting patterns. Enjoy your knitting! 🧶
+
+
+### What is what?
+
+![IMG_5590](https://github.com/user-attachments/assets/e5f61698-9cc1-40b7-b9c0-9b9e29e6ff9f)
+
+
 
 Let's break it down:
 
@@ -179,5 +187,10 @@ for result in results:
 ```
 
 PS. This isn't including handling errors, check out [Day 2](https://github.com/aimeelramirez/Bunny/wiki/Day-2-%E2%80%90-Real%E2%80%90Time-Loop-Counting-in-Knitting) for more details! 
+
+
+Don't forget about self-care: 👍🏽
+
+![IMG_5589](https://github.com/user-attachments/assets/c40580b9-4094-4eee-93ea-5354f635994f)
 
 Additionally, I am currently open to opportunities for hire. If you have any openings, please feel free to reach out! 🚀
