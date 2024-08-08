@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/e65bbe60-9380-4eac-b1cf-0bb04f6d6597
+(I'd like to now capture the looms/loops per stick in real time). 
 ### Page 2: Research 📚
 
 **Day 1 - Exploring Resources for New Knitters 🧶:**
