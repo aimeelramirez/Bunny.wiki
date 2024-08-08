@@ -3,7 +3,6 @@
 
 ## Table of Contents 📑
 - [Day 2 ‐ RealTime-Loop-Counting-in-Knitting](https://github.com/aimeelramirez/Bunny/wiki/Day-2-%E2%80%90-Real%E2%80%90Time-Loop-Counting-in-Knitting) 🔍
-
 - [Day 1 ‐ Research](https://github.com/aimeelramirez/Bunny/wiki/Day-1-%E2%80%90-Research) 🔍
 - [Introduction](https://github.com/aimeelramirez/Bunny/wiki/Introduction) 📜
 
