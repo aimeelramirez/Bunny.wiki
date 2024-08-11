@@ -199,7 +199,7 @@ if __name__ == "__main__":
 
 I'm hosting the dataset on Kaggle so it can be easily cited in Python. I'll ensure the model looks much better than I did in these photos (Excuse my eczema, patchy skin, and no make-up; just being transparent)! 😅
 
-To be continued next week after spending time with my little one. 🐣
+<u> To be continued next week after spending time with my little one. 🐣</u> Nevermind...it was canceled. (Again).
 
 **Additional Resources:**
 - [Object Detection Counting with TensorFlow](https://github.com/ahmetozlu/tensorflow_object_counting_api?tab=readme-ov-file)
