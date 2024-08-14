@@ -5,4 +5,6 @@
 ![Video](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3dzZjdraWppZDRvNnZqNDllempqYWpibm1wc2U1a3FrM3J2eG5vZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EsfrKfOIgQ6utskRHI/giphy-downsized-large.gif)
 
 
-The change is that got white yarn for the tracking. The lighting could be a factor too.
+Switched to white yarn for tracking, and lighting might also be influencing the results.
+
+Code work to be deployed soon!
