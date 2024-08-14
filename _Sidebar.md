@@ -22,5 +22,3 @@
 | [Frontend](_blank) 💻 |
 | [Backend](_blank) 🔧 |
 
-## Pinterest Images/Videos as a Resource 📚:
-[Pinterest API Documentation](https://developers.pinterest.com/docs/api/v5/introduction) 📖
