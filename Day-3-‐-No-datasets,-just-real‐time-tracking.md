@@ -3,3 +3,6 @@
 ![3](https://github.com/user-attachments/assets/03a72e0e-9db6-45fb-93ba-4463d237a661)
 
 ![Video](https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3dzZjdraWppZDRvNnZqNDllempqYWpibm1wc2U1a3FrM3J2eG5vZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EsfrKfOIgQ6utskRHI/giphy-downsized-large.gif)
+
+
+The change is that got white yarn for the tracking. The lighting could be a factor too.
