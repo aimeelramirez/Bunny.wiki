@@ -7,7 +7,8 @@
 
 Switched to white yarn for tracking, and lighting might also be influencing the results.
 
-`import cv2
+```python 
+import cv2
 import mediapipe as mp
 import numpy as np
 
@@ -102,4 +103,5 @@ while cap.isOpened():
         break
 
 cap.release()
-cv2.destroyAllWindows()`
+cv2.destroyAllWindows()
+```
