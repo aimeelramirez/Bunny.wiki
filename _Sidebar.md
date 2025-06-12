@@ -9,6 +9,6 @@
 | 🚧 Project Links 🔗 |
 | -- |
 | [Demo App](https://github.com/aimeelramirez/loop-detector-app) 🌐 |
-| [Frontend](https://github.com/aimeelramirez/loop-detector-app/frontend) 💻 |
-| [Backend](https://github.com/aimeelramirez/loop-detector-app/backend)🔧 |
+| [Frontend](https://github.com/aimeelramirez/loop-detector-app/tree/main/frontend) 💻 |
+| [Backend](https://github.com/aimeelramirez/loop-detector-app/tree/main/backend)🔧 |
 
