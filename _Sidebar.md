@@ -8,7 +8,7 @@
 ##### Under Construction (no links as of yet.)
 | 🚧 Project Links 🔗 |
 | -- |
-| [Demo App](_blank) 🌐 |
-| [Frontend](_blank) 💻 |
-| [Backend](_blank) 🔧 |
+| [Demo App](https://github.com/aimeelramirez/loop-detector-app) 🌐 |
+| [Frontend](https://github.com/aimeelramirez/loop-detector-app/frontend) 💻 |
+| [Backend](https://github.com/aimeelramirez/loop-detector-app/backend)🔧 |
 
